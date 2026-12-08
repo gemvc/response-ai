@@ -1,0 +1,45 @@
+{
+    "name": "gemvc/response-ai",
+    "description": "AI Streaming (SSE & NDJSON) HTTP response package for GEMVC (Apache/Nginx/FrankenPHP/OpenSwoole) implementing gemvc/response-contracts.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["gemvc", "http", "ai", "llm", "sse", "ndjson", "streaming", "response", "openswoole", "frankenphp"],
+    "authors": [
+        {
+            "name": "Ali Khorsandfard",
+            "homepage": "https://www.gemvc.de"
+        }
+    ],
+    "homepage": "https://github.com/gemvc/response-ai",
+    "support": {
+        "issues": "https://github.com/gemvc/response-ai/issues",
+        "source": "https://github.com/gemvc/response-ai"
+    },
+    "require": {
+        "php": ">=8.2",
+        "gemvc/response-contracts": "^1.0"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Gemvc\\Response\\Ai\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Gemvc\\Response\\Ai\\Tests\\": "tests/"
+        }
+    },
+    "archive": {
+        "exclude": ["/tests", "/.github", "/.phpunit.cache", "/.phpunit.result.cache", "/phpunit.xml", "/phpstan.neon"]
+    },
+    "scripts": {
+        "phpstan": "phpstan analyse --no-progress",
+        "test": "phpunit --no-coverage"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
